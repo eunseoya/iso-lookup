@@ -1,0 +1,5 @@
+{
+  "name": "ISO Code Search",
+  "description": "Search for ISO 639 language codes and ISO 3166 country codes.",
+  "requestFramePermissions": []
+}
