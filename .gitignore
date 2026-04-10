@@ -8,3 +8,6 @@ coverage/
 !.env.example
 .github/
 .idea/
+
+# Local Netlify folder
+.netlify
